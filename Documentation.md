@@ -15,6 +15,7 @@ python prowl.py -c "Yahoo" -e "&lt;fn&gt;&lt;ln&gt;@yahoo.com"
 python prowl.py -c "Yahoo" -e "&lt;fn&gt;&lt;ln&gt;@yahoo.com" -j
 
 ### Search subdomains
+(UDP 53 needs to be allowed outbound - otherwise slow results)
 python prowl.py -c "Yahoo" -e "&lt;fn&gt;&lt;ln&gt;@yahoo.com" -s
 
 ### Change search depth
