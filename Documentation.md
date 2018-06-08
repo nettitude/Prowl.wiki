@@ -1,6 +1,6 @@
 ## Install Instructions
 
-* git clone https://github.com/pickfordmatt/prowl
+* git clone https://github.com/nettitude/prowl
 * pip install -r requirements.txt
 
 ## Requirements
